@@ -1,0 +1,22 @@
+{
+  "name": "helpfordesk",
+  "version": "0.1.0",
+  "description": "Helpfordesk Claude-plugin céges előfizetéssel és a felhasználó saját Helpfordesk-jogosultságaival.",
+  "author": {
+    "name": "helpfordesk",
+    "email": "zsolt.szabo@helpfordesk.com"
+  },
+  "homepage": "https://github.com/helpfordesk/helpfordesk-claude-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helpfordesk/helpfordesk-claude-plugin.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "helpfordesk",
+    "mcp",
+    "support",
+    "tickets",
+    "multi-tenant"
+  ]
+}

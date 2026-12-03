@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "helpfordesk": {
+      "command": "node",
+      "args": [
+        "mcp-server/index.js"
+      ],
+      "env": {
+        "HELPFORDESK_BASE_URL": "${HELPFORDESK_BASE_URL}",
+        "HELPFORDESK_ACCESS_TOKEN": "${HELPFORDESK_ACCESS_TOKEN}"
+      }
+    }
+  }
+}
