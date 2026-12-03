@@ -1,0 +1,28 @@
+{
+  "name": "helpfordesk-marketplace",
+  "owner": {
+    "name": "helpfordesk",
+    "email": "zsolt.szabo@helpfordesk.com"
+  },
+  "metadata": {
+    "description": "Helpfordesk Claude plugin marketplace with multi-tenant MCP integration and per-user permissions."
+  },
+  "plugins": [
+    {
+      "name": "helpfordesk",
+      "source": {
+        "source": "github",
+        "repo": "helpfordesk/helpfordesk-claude-plugin"
+      },
+      "description": "Helpfordesk Claude-plugin céges előfizetéssel és a felhasználó saját Helpfordesk-jogosultságaival.",
+      "version": "0.1.0",
+      "keywords": [
+        "helpfordesk",
+        "mcp",
+        "support",
+        "tickets",
+        "multi-tenant"
+      ]
+    }
+  ]
+}
